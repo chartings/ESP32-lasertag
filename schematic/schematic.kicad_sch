@@ -1,0 +1,64 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "4a368d83-346f-4f3c-86d5-9f8480a35cd9")
+	(paper "A4")
+	(title_block
+		(title "ESPtag schematics")
+		(date "2026-04-07")
+		(rev "1")
+		(comment 1 "Nathan McCaul")
+		(comment 2 "Carter Hartings")
+		(comment 3 "Designed by")
+	)
+	(lib_symbols)
+	(sheet
+		(at 22.86 64.77)
+		(size 106.68 71.12)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "23976b61-b0c6-4f84-a7f6-43f9d16afbb4")
+		(property "Sheetname" "transmitter"
+			(at 22.86 64.0584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "transmitter.kicad_sch"
+			(at 22.86 136.4746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "schematic"
+				(path "/4a368d83-346f-4f3c-86d5-9f8480a35cd9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
